@@ -1,0 +1,8 @@
+flask
+flask-socketio
+onnxruntime
+numpy
+Pillow
+opencv-python-headless
+eventlet
+flask-cors

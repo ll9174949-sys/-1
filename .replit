@@ -1,0 +1,12 @@
+run = "python3 app.py"
+modules = ["python-3.11"]
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[nix]
+packages = ["iana-etc", "oneDNN", "psmisc", "re2"]
+
+[agent]
+expertMode = true
